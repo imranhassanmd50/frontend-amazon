@@ -1,0 +1,98 @@
+.headContainer{
+    color:black;
+    height: 10%;
+    width: 100%;
+    /* background-color: blue; */
+    background-color: #2f3237;;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    position: fixed;
+    cursor: pointer;
+    
+}
+.logo{
+    width: 20%;
+    height: 100%;
+    /* background-color: black; */
+}
+.input{
+    width: 45%;
+    height: 90%;
+    display: flex;
+}
+#inputBox{
+    width: 90%;
+    font-size: 20px;
+    padding-left: 20px;
+    border-radius: 10px 0 0 10px;
+    /* height: 100%; */
+}
+.search{
+    border-radius: 0 10px 10px 0;
+    background-color: #ffce12;
+}
+.search:active{
+    background-color: #ae8e10;
+}
+.returns{
+    width: 15%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    /* background-color: black; */
+}
+.cart{
+    width: 15%;
+    height: 100%;
+    display: flex;
+}
+.cartDiv{
+    display: flex;
+    flex-direction: column;
+}
+.cart label{
+    margin-left: 5px;
+    margin-top: 30px;
+    color: white;
+    font-size: 20px;
+}
+.cartSpan{
+    position: absolute;
+    margin-left: 40px;
+    color: #f08804;
+}
+.user-profile{
+    color: white;
+    width: 10%;
+    height: 90%;
+    margin-right: 5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.user-icon{
+    width: 50%;
+    height: 60%;
+}
+.logout-container{
+    width: 130px;
+    height: 50px;
+    color: white;
+    background: linear-gradient(90deg, #667eea, #764ba2);
+    display: flex;
+    gap: 10px;
+    position: absolute;
+    left: 87%;
+    margin-top: 54px;
+    align-items: center;
+    justify-content: center;
+}
+.logout-icon{
+    width: 20px;
+    height: 100px;
+}
